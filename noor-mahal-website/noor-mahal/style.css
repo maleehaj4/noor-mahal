@@ -1,0 +1,74 @@
+:root{--bg:#3a0820;--deep:#27041a;--gold:#e9c46a;--ivory:#fff3e2;--rani:#c2185b;--teal:#0f5c59;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ivory);font:300 17px/1.7 Jost,sans-serif}
+h1,h2,h3,.logo{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;line-height:1.1}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ivory);outline-offset:3px}
+nav,section,footer{padding:24px max(20px,calc((100% - 1100px)/2))}
+nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-bottom:1px solid #e9c46a55}
+.logo{font-size:1.6rem;color:var(--gold)}
+nav div{display:flex;gap:24px}
+.zari{height:14px;background:repeating-linear-gradient(45deg,var(--gold) 0 4px,transparent 4px 9px),repeating-linear-gradient(-45deg,var(--gold) 0 4px,transparent 4px 9px);border-block:2px solid var(--gold)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-block:64px;background:radial-gradient(circle at 75% 40%,#7a1143,transparent 60%)}
+h1{font-size:clamp(2.8rem,7vw,5.6rem);margin-bottom:24px}
+.btn{display:inline-block;background:var(--gold);color:var(--deep);border:0;padding:14px 30px;font:500 1rem Jost,sans-serif;cursor:pointer;margin-top:28px}
+.arch{border-radius:999px 999px 0 0;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:10px}
+.silk{aspect-ratio:3/4;width:100%;max-width:400px;justify-self:center;background:repeating-linear-gradient(100deg,#0000 0 22px,#ffffff2b 36px,#0000002e 58px),radial-gradient(var(--gold) 2px,transparent 3px) 0 0/32px 32px,linear-gradient(160deg,var(--rani),#6d0a35)}
+h2{font-size:clamp(2rem,4.5vw,3.2rem);text-align:center;color:var(--gold);margin-bottom:40px}
+section{padding-block:72px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.piece{text-align:center}
+.piece .arch{aspect-ratio:3/4;margin-bottom:28px}
+.p1{background:radial-gradient(var(--gold) 3px,transparent 4px) 0 0/36px 36px,linear-gradient(#a3123f,#4d0620)}
+.p2{background:repeating-linear-gradient(90deg,#e9c46a66 0 2px,transparent 2px 24px),linear-gradient(#147a72,#06302f)}
+.p3{background:repeating-conic-gradient(#e9c46a40 0 25%,transparent 0 50%) 0 0/40px 40px,linear-gradient(#6a2c91,#2b0b45)}
+h3{font-size:1.7rem}
+.piece strong{font-weight:500;color:var(--gold)}
+.story{background:var(--ivory);color:var(--deep);text-align:center}
+.story h2{color:var(--bg)}
+.story p{max-width:620px;margin:auto}
+form{max-width:520px;margin:auto;display:grid;gap:14px}
+input,select{width:100%;padding:14px;background:var(--deep);color:var(--ivory);border:1px solid var(--gold);font:inherit}
+form .btn{margin:6px 0 0}
+#done{text-align:center;color:var(--gold);min-height:1.7em}
+footer{background:var(--deep);text-align:center}
+.alt{background:var(--deep)}
+.p4{background:radial-gradient(circle,#0000 8px,#e9c46a77 9px,#0000 11px) 0 0/30px 30px,linear-gradient(#b4531a,#5a2106)}
+.p5{background:repeating-linear-gradient(45deg,#e9c46a44 0 3px,#0000 3px 18px),linear-gradient(#1f3f8f,#0b163d)}
+.p6{background:repeating-radial-gradient(circle at 50% 100%,#0000 0 24px,#e9c46a55 25px 27px),linear-gradient(#c2185b,#550a2b)}
+.steps{max-width:640px;margin:auto;padding-left:1.4em}
+.steps li{margin-bottom:22px;padding-left:10px}
+.steps li::marker{color:var(--gold);font:1.6rem "Bodoni Moda",serif}
+details{max-width:640px;margin:auto;border-bottom:1px solid #e9c46a66;padding:18px 0}
+summary{cursor:pointer;color:var(--gold);font-size:1.15rem}
+@media(max-width:760px){.hero,.grid{grid-template-columns:1fr}.grid .piece{max-width:340px;width:100%;margin:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h1,h2,nav .logo{background:linear-gradient(100deg,#b8862b,#fff6cf 25%,#e9c46a 50%,#fff6cf 75%,#b8862b) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+.story h2{background:none;color:var(--bg);animation:none}
+@keyframes shine{to{background-position:200% 0}}
+.arch{box-shadow:0 0 0 5px var(--deep),0 0 0 7px var(--gold),0 0 50px #e9c46a66;transition:transform .5s,box-shadow .5s}
+.piece:hover .arch{transform:translateY(-10px);box-shadow:0 0 0 5px var(--deep),0 0 0 7px var(--gold),0 0 80px #ffd97acc}
+.zari{height:22px;box-shadow:0 0 22px #e9c46a99}
+.btn{border-radius:40px;box-shadow:0 0 28px #e9c46aaa}
+.petal{position:fixed;top:-20px;width:12px;height:16px;border-radius:100% 0;background:linear-gradient(#ffd97a,#c2185b);pointer-events:none;z-index:5;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(540deg)}}
+@media(prefers-reduced-motion:reduce){.petal{display:none}h1,h2,nav .logo{animation:none}}
+.lights{display:flex;justify-content:space-between;overflow:hidden;padding:0 8px;border-top:1px solid var(--gold)}
+.lights i{flex:none;width:8px;height:12px;margin:8px 8px 6px;border-radius:50%;background:#ffe7a3;box-shadow:0 0 14px 5px #ffc94d99;animation:twinkle 1.8s ease-in-out infinite alternate}
+.lights i:nth-child(odd){animation-delay:-1.8s}
+@keyframes twinkle{to{opacity:.25}}
+.banner{overflow:hidden;white-space:nowrap;background:linear-gradient(90deg,var(--rani),#6a2c91,var(--teal));padding:10px 0;font:italic 1.5rem "Bodoni Moda",serif}
+.banner span{display:inline-block;padding-left:100%;animation:run 22s linear infinite}
+@keyframes run{to{transform:translateX(-100%)}}
+.hero{position:relative}
+h2::after{content:"❖ ❖ ❖";display:block;font-size:1rem;letter-spacing:12px;color:var(--gold);margin-top:14px}
+@media(prefers-reduced-motion:reduce){.lights i,.banner span{animation:none}.banner{white-space:normal;text-align:center}.banner span{padding:0}}
+.p1{background:url(images/lehenga.jpg) center top/cover}
+.p2{background:url(images/saree.jpg) center top/cover}
+.p3{background:url(images/khada-dupatta.jpg) center top/cover}
+.p4{background:url(images/sharara.jpg) center/cover}
+.p5{background:url(images/gown.jpg) center/cover}
+.p6{background:url(images/anarkali.jpg) center/cover}
+h1{line-height:1.2;padding-bottom:.12em}
+.silk{background:url(images/bride.jpg) center top/cover}
